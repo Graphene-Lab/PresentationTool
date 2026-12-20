@@ -36,3 +36,6 @@ Self-contained HTML presentations, created and fixed by the model (LLM-driven de
 
 Publishes a GitHub release zip **and** a NuGet package; AgentBridge ships it in every release.
 AIOffice does not build it into its dev `Tools/`.
+
+Publish the `v*` tag (GitHub Release zip) before any host release that must ship it: hosts take
+the latest published zip at build time and the updater replaces `Tools/PresentationTool/` with it.
